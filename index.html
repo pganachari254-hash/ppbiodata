@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Prajwal G | Personal Space</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+  <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+<div id="particles"></div>
+
+<nav>
+  <div class="logo">PRAJWAL<span>.</span></div>
+  <div class="menu" onclick="toggleMenu()"><i class="fa-solid fa-bars"></i></div>
+  <div class="navlinks" id="navlinks">
+    <a href="#home" onclick="closeMenu()">Home</a>
+    <a href="#about" onclick="closeMenu()">About</a>
+    <a href="#details" onclick="closeMenu()">Details</a>
+    <a href="#education" onclick="closeMenu()">Education</a>
+    <a href="#hobbies" onclick="closeMenu()">Hobbies</a>
+    <a href="#contact" onclick="closeMenu()">Contact</a>
+  </div>
+</nav>
+
+<section class="hero" id="home">
+  <div class="hero-content reveal">
+    <span class="tag"><i class="fa-solid fa-circle"></i> WELCOME TO MY WORLD</span>
+    <h1>Hey, I'm<br><span class="gradient">Prajwal Ganachari</span><br></h1>
+    <p>A Computer Science Engineering student who loves technology, sports, learning new things and turning ideas into reality.</p>
+    <div class="buttons">
+      <a href="#about" class="btn primary">Explore My World <i class="fa-solid fa-arrow-down"></i></a>
+      <a href="#contact" class="btn secondary">Contact Me</a>
+    </div>
+  </div>
+  <div class="profile-wrap reveal">
+    <div class="profile">
+      <!-- Add your photo as photo.jpg in this folder -->
+      <img src="prajwal.jpeg" alt="Prajwal's profile photo"
+      onerror="this.style.display='none';this.parentElement.textContent='PG';">
+    </div>
+  </div>
+</section>
+
+<section id="about">
+  <div class="section-title reveal">
+    <small>GET TO KNOW ME</small>
+    <h2>More Than Just <span class="gradient">A Name</span></h2>
+    <p>A little introduction about the person behind this website.</p>
+  </div>
+  <div class="about-grid">
+    <div class="glass reveal">
+      <h3><i class="fa-solid fa-user-astronaut gradient"></i> My Story</h3>
+      <p>My name is Prajwal Ganachari. I am a Computer Science and Engineering student from Karnataka. I enjoy learning, exploring technology and improving myself. I believe every day is a new opportunity to grow.</p>
+    </div>
+    <div class="flip-card reveal" onclick="this.classList.toggle('active')">
+      <div class="flip-inner">
+        <div class="glass flip-front">
+          <i class="fa-solid fa-wand-magic-sparkles"></i>
+          <h3>Discover Me</h3>
+          <p>Tap or hover to reveal a few facts about me.</p>
+        </div>
+        <div class="glass flip-back">
+          <h3 class="gradient">The Person</h3>
+          <p>Curious mind • Tech learner<br>Sports  • Chess enthusiast<br>Always ready to learn something new.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="details">
+  <div class="section-title reveal">
+    <small>THE PERSONAL SIDE</small>
+    <h2>Personal <span class="gradient">Details</span></h2>
+  </div>
+  <div class="details-grid">
+    <div class="glass detail reveal"><i class="fa-solid fa-user"></i><small>Full Name</small><strong>Prajwal Ganachari</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-calendar"></i><small>Date of Birth</small><strong>13 May 2006</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-venus-mars"></i><small>Gender</small><strong>Male</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-flag"></i><small>Nationality</small><strong>Indian</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-om"></i><small>Religion</small><strong>Hindu</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-language"></i><small>Languages</small><strong>Kannada, Hindi, Telugu</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-location-dot"></i><small>Address</small><strong>Navalgunda, Hubli, Dharwad, Karnataka</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-person"></i><small>Father's Name</small><strong>Basavaraj Ganachari</strong></div>
+    <div class="glass detail reveal"><i class="fa-solid fa-person-dress"></i><small>Mother's Name</small><strong>Pushpa Ganachari</strong></div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="section-title reveal">
+    <small>MY LEARNING JOURNEY</small>
+    <h2>Education <span class="gradient">Journey</span></h2>
+  </div>
+  <div class="timeline">
+    <div class="glass timeline-item reveal">
+      <h3><i class="fa-solid fa-graduation-cap gradient"></i> Bachelor of Engineering</h3>
+      <p>Computer Science and Engineering</p>
+      <p>SKSV MACET, Laxmeshwar</p>
+      <p>Visvesvaraya Technological University, Belagavi</p>
+      <p>Currently studying 5th Semester • Expected Graduation: 2028</p>
+    </div>
+  </div>
+</section>
+
+<section id="hobbies">
+  <div class="section-title reveal">
+    <small>WHEN I'M NOT STUDYING</small>
+    <h2>My <span class="gradient">Interests</span></h2>
+    <p>The things that keep me active and inspired.</p>
+  </div>
+  <div class="hobby-grid">
+    <div class="glass hobby reveal">
+      <i class="fa-solid fa-people-group"></i>
+      <h3>Kabaddi</h3>
+      <p>Teamwork, strength, strategy and sportsmanship.</p>
+    </div>
+    <div class="glass hobby reveal">
+      <i class="fa-solid fa-chess-knight"></i>
+      <h3>Chess</h3>
+      <p>Thinking ahead, patience and smart decisions.</p>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="section-title reveal">
+    <small>LET'S CONNECT</small>
+    <h2>Get In <span class="gradient">Touch</span></h2>
+    <p>Feel free to connect with me through these platforms.</p>
+  </div>
+  <div class="glass contact-box reveal">
+    <h3>Let's stay connected!</h3>
+    <p style="margin:15px 0 25px">I would be happy to hear from you.</p>
+    <div class="buttons" style="justify-content:center;margin-bottom:25px">
+      <a class="btn primary" href="tel:8310935329"><i class="fa-solid fa-phone"></i> Call Me</a>
+      <a class="btn secondary" href="pganachari254@gmail.com"><i class="fa-solid fa-envelope"></i> Email Me</a>
+    </div>
+    <div class="socials">
+      <a href="https://www.instagram.com/rock_hari_17?fqnt=MXUweDRycmkzOWdhNw==" target="_blank" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+      <a href="https://www.facebook.com/share/19d99YyS5a/" target="_blank" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      <a href="pganachari254@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  Designed with <i class="fa-solid fa-heart" style="color:#ff5e8a"></i> by Prajwal Ganachari
+  <br><br>© 2026 • My Personal Space
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
